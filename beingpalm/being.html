@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Being palm</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bebas+Neue&family=Bitcount+Prop+Double+Ink:wght@100..900&family=Carattere&family=Fleur+De+Leah&family=Marck+Script&family=Qwitcher+Grypen:wght@400;700&display=swap" rel="stylesheet">
+ 
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Background image */
+    header {
+      background: url(pic7.jpeg) 
+                   center center/cover;
+      min-height: 500px;
+      color: white;
+    }
+         header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      
+      height: 150vh;
+     position: relative;
+      z-index: -5;
+    }
+
+    /* Page margin - adjusts with screen size */
+    .page-container {
+      margin-left: 60px;
+      margin-right: 60px;
+    }
+
+    @media (max-width: 992px) {  /* Tablet */
+      .page-container {
+        margin-left: 30px;
+        margin-right: 30px;
+      }
+    }
+
+    @media (max-width: 576px) {  /* Mobile */
+      .page-container {
+        margin-left: 15px;
+        margin-right: 15px;
+      }
+    }
+
+    /* Navbar custom styling */
+    .navbar-custom {
+      background: none;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar-brand {
+        font-family:Georgia, 'Times New Roman', Times, serif;
+      padding: 20px 20px;
+       /* font-weight: 400; */
+        font-style: oblique;
+      font-size:50px;
+      font-weight: bold;
+      color:purple ;
+    }
+    .nav-link {
+      color: rgb(240, 237, 237);
+      /* background-color: rgb(0,0,0,.5); */
+      font-weight: bolder;
+      font-size: 20px;
+      padding: 10px 20px !important;
+    }
+
+    .nav-link:hover {
+        color: rgb(0, 0, 0);
+      /* transition: transform 0.3s ease; */
+      opacity: 1;
+    }
+    .nav-link:active {
+        color: black;
+        background-color: lightsalmon;
+        /* text-decoration: underline; */
+    }
+
+  </style>
+</head>
+
+<body>
+    <header class="page-container" style="background-image: url(pic7.jpeg);">
+  <div class="page-container">
+
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+      <div class="container-fluid d-flex justify-content align-items-center">
+
+        <!-- Brand name (left) -->
+        <a class="navbar-brand" href="#">Being</a>
+
+        <!-- Centered navigation -->
+        <div class="d-flex justify-content-center flex-grow-1">
+          <ul class="navbar-nav d-flex justify-content-center">
+            <li class="nav-item"><a class="nav-link " href="index.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link active" href="being.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="dubai.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+  </div>
+</header>
+
+
+ <!-- offerings -->
+  <section class="page-container" style="height: 650px; background-color: rgb(229, 238, 240)">
+    <div class="container  page-container " style="text-align: left; ">
+        <div class="row align-items-start" style="padding: 25px 5px;">
+            <div class="col">
+                <p  style="font-size: 20px; font-weight: bold;">OFFERINGS</p>
+                <p style="font-size: 24px;">We offer a range of services to help <br>you improve your emotional well being.  </p>
+            </div>
+            <div class="col">
+                <p>We believe that everyone deserves access to high-quality mental health resources, and we are committed to making our services affordable and accessible to all.</p>
+                <p style="border: 2px solid rgb(41, 40, 40); border-radius: 30px;width: max-content; font-size: 14px;">
+                       Say yes to Well<b>BEING </b> 
+                </p>
+            </div>
+
+        </div>
+            <div class="container text-center">
+             <div class="row row-cols-6 row-cols-sm-2 row-cols-md-4" >
+                <div class="col"><img src="pic2.jpeg" alt="pic2" style="border-left: 2px solid black; padding-left: 20px;">
+                    <p style="font-family: 'Times New Roman', Times, serif ; padding-left: 90px; font-size: large;width: 150px; text-align: center;">Emotional Wellness Retreats
+                        </p>
+                    </div>
+                <div class="col"><img src="pic9.jpeg" alt="pic9" style="border-left: 2px solid black; padding-left: 20px;width: 110px;" >
+                    <p style="font-family: 'Times New Roman', Times, serif ; padding-left: 90px; font-size: large;width: 150px; text-align: center;">Half-Day Retreats</p></div>
+                <div class="col"><img src="pic8.jpeg" alt="pic8" style="border-left: 2px solid black;
+                 padding-left: 20px;">
+                    <p style="font-family: 'Times New Roman', Times, serif ; padding-left: 90px; font-size: large;width: 150px; text-align: center;">Full-Day Retreats</p></div>
+                <div class="col align-items-end"><img src="pic13.jpeg" alt="pic13" style="border-left: 2px solid black;
+                 padding-left: 20px;">
+                    <p style="font-family: 'Times New Roman', Times, serif ; padding-left: 90px;
+                     font-size: large;width: 200px; text-align: center;">Ayurveda Retreats</p></div>
+                <div class="col"><img src="pic4.jpeg" alt="pic4" style="border-left: 2px solid black; 
+                padding-left: 20px;">
+                 <p style="font-family: 'Times New Roman', Times, serif ; padding-left: 90px; 
+                 font-size: large;width: 200px; text-align: center;">Emotional Wellness Retreats </p>
+                </div>
+                <div class="col"><img src="pic15.PNG" alt="pic15" style="border-left: 2px solid black; padding-left: 20px;">
+                    <p style="font-family: 'Times New Roman', Times, serif ; padding-left: 90px; font-size: large;width: 200px; text-align: center;">Weight Management Retreats</p></div>
+                <div class="col"><img src="pic3.jpeg" alt="pic3" style="border-left: 2px solid black; padding-left: 20px;">
+                    <p style="font-family: 'Times New Roman', Times, serif ; padding-left: 90px; 
+                    font-size: large;width: 200px; text-align: center;">Detox & Cleanse Lifestyle Retreats</p>
+                </div>
+                
+            </div>
+</div>
+
+    </div>
+  </section>
+
+
+  <!-- Holistic corporation  -->
+  <section>
+    <div class="page-container" style="background-image: url(watch1.jpeg);background-size: cover; height: 650px;">
+        <div class="container align-items-start" style="position: absolute; font-family: Georgia, 'Times New Roman', Times, serif;
+         width: 700px;  text-align: left;">
+            <div class="row align-items-start" style="margin: 60px;">
+                <h1> HOLISTIC CORPORATE WELLNESS EXPERT.</h1>
+                <p style=" padding: 10px; font-size: 18px;">
+Being a happiness strategist and community builder, Sumesh Gopal had the opportunity to invest many years in the field of holistic wellbeing, focusing on physical, mental and emotional wellbeing through detox and cleanse, emotional wellbeing. lifestyle, yoga and mindfulness retreats.
+</p>
+<p >He specializes in corporate wellbeing helping corporate leaders retreat and savour each micro-moment, to reset their body, mind and being to supercharge their creativity, productivity, clarity of mind, build resilience and overcome burnout, stress and anxieties through mindfulness at work, falling in love with taking care of ourselves by igniting our inner spark, finding our meaning and purpose
+</p>
+<p>He believes that true happiness comes from within, and his aim is to help others tap into their inner strength and find balance and equanimity in all aspects of their lives and achieve peak performance</p>
+                <!-- <p style="border: 4px solid rgb(0, 0, 0);background-color: black; color: white; border-radius: 50px; width: max-content;"> Book a Session With <b>BEING</b></p> -->
+            </div>
+        </div>
+    </div>
+  </section>
+
+<!-- footer -->
+
+  <section>
+    <div class="page-container" style="background-image: url(pic16.jpeg);background-size: cover; height: 650px;">
+        <div class="container align-items-start" style="position: absolute; font-family: Georgia, 'Times New Roman', Times, serif;
+         width: 600px;  text-align: left;">
+            <div class="row align-items-start" style="margin: 80px;">
+                <h1> We believe that true happiness comes from within.</h1>
+                <p style="font-size: x-large; padding: 50px 0px;">his aim is to help others tap into their inner strength and find balance and equanimity in all aspects of their lives and achieve peak performance</p>
+                <p style="border: 4px solid rgb(0, 0, 0);background-color: black; color: white; border-radius: 50px; width: max-content;"> Book a Session With <b>BEING</b></p>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- footer end note -->
+<footer class="page-container" style="height: 50vh; background-color: black;bottom: 0;">
+    <div class="container text-center" >
+        <div class="row align-items-start">
+           <div class="col navbar-brand" style="text-align: left; font-size: 200px;left: 0;font-weight: 500; color: white; !important">
+              Being
+            </div>
+            <div class="col row " style="padding: 40px 20px;text-align: left;color: white;">
+                <h3>Being Emotional Wellness, ASA Clinics</h3>
+                <p>The Retreat Palm Dubai M Gallery by Sofitel, East Crescent, Palm Jumeirah, Dubai, United Arab Emirates</p>
+                <p>suumesh@beingpalmdubai.com</p>
+                <span> +97152 6348539</span> <span> +97158 9829188</span>
+              </div>
+              </div>
+            </div>
+</footer>
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
